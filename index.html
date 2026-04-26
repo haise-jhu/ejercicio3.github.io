@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Sección Principal — Ejercicio 3</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:wght@700;900&family=Instrument+Sans:wght@400;500&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="estilo.css" />
+</head>
+<body>
+
+  <!-- ===== BARRA DE NAVEGACIÓN ===== -->
+  <nav class="navbar">
+    <span class="navbar__logo">Estudio<em>MX</em></span>
+    <ul class="navbar__links">
+      <li><a href="#">Inicio</a></li>
+      <li><a href="#">Servicios</a></li>
+      <li><a href="#">Portafolio</a></li>
+      <li><a href="#">Contacto</a></li>
+    </ul>
+  </nav>
+
+  <!-- ===== SECCIÓN PRINCIPAL (HERO) — DISEÑO HORIZONTAL ===== -->
+  <section class="hero">
+
+    <!-- LADO IZQUIERDO: texto -->
+    <div class="hero__texto">
+      <span class="hero__etiqueta">✦ Diseño &amp; Desarrollo</span>
+      <h1 class="hero__titulo">
+        Creamos experiencias digitales que inspiran
+      </h1>
+      <p class="hero__descripcion">
+        Somos un estudio especializado en diseño web y branding. 
+        Transformamos ideas complejas en interfaces claras, elegantes 
+        y funcionales para marcas con visión.
+      </p>
+      <div class="hero__acciones">
+        <button class="boton boton--primario">Ver nuestro trabajo</button>
+        <button class="boton boton--secundario">Contáctanos</button>
+      </div>
+    </div>
+
+    <!-- LADO DERECHO: imagen simulada -->
+    <div class="hero__imagen-bloque">
+      <div class="imagen-simulada">
+        <div class="imagen-simulada__decoracion"></div>
+        <div class="imagen-simulada__centro">
+          <span class="imagen-simulada__icono">◈</span>
+          <p>Imagen del proyecto</p>
+          <small>1200 × 900 px</small>
+        </div>
+      </div>
+      <!-- Etiqueta flotante decorativa -->
+      <div class="badge">
+        <span class="badge__numero">+120</span>
+        <span class="badge__texto">proyectos entregados</span>
+      </div>
+    </div>
+
+  </section>
+
+  <!-- ===== SECCIÓN COLUMNA — DISEÑO VERTICAL ===== -->
+  <section class="columna-explicacion">
+    <h2 class="columna-explicacion__titulo">Versión vertical con <code>flex-direction: column</code></h2>
+
+    <!-- Hero en versión vertical -->
+    <div class="hero hero--vertical">
+      <div class="hero__texto hero__texto--centrado">
+        <span class="hero__etiqueta">✦ Modo columna activo</span>
+        <h1 class="hero__titulo hero__titulo--pequeno">
+          Cuando el diseño necesita fluir de arriba hacia abajo
+        </h1>
+        <p class="hero__descripcion">
+          Con <code>flex-direction: column</code> los bloques se apilan 
+          verticalmente en lugar de estar lado a lado.
+        </p>
+        <button class="boton boton--primario">Explorar</button>
+      </div>
+
+      <div class="hero__imagen-bloque hero__imagen-bloque--centrado">
+        <div class="imagen-simulada imagen-simulada--pequena">
+          <div class="imagen-simulada__centro">
+            <span class="imagen-simulada__icono">◈</span>
+            <p>Imagen del proyecto</p>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Explicación de casos de uso -->
+    <div class="casos">
+      <h3 class="casos__titulo">¿Cuándo es útil usar <code>flex-direction: column</code>?</h3>
+      <div class="casos__lista">
+
+        <div class="caso">
+          <span class="caso__icono">📱</span>
+          <div>
+            <strong>Diseño móvil (responsive)</strong>
+            <p>En pantallas pequeñas, dos columnas lado a lado quedan muy estrechas. Cambiar a columna apila el contenido de forma legible y cómoda.</p>
+          </div>
+        </div>
+
+        <div class="caso">
+          <span class="caso__icono">📰</span>
+          <div>
+            <strong>Artículos y posts de blog</strong>
+            <p>El texto fluye naturalmente de arriba abajo. La imagen va primero como cabecera visual y el cuerpo del artículo continúa debajo.</p>
+          </div>
+        </div>
+
+        <div class="caso">
+          <span class="caso__icono">🃏</span>
+          <div>
+            <strong>Tarjetas de contenido</strong>
+            <p>Las tarjetas suelen tener imagen en la parte superior, título, descripción y botón apilados verticalmente — estructura ideal para <code>column</code>.</p>
+          </div>
+        </div>
+
+        <div class="caso">
+          <span class="caso__icono">📋</span>
+          <div>
+            <strong>Formularios y pasos</strong>
+            <p>Los campos y secciones de un formulario se leen de arriba a abajo. Usar columna hace que el orden visual coincida con el orden lógico.</p>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+</body>
+</html>
